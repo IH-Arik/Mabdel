@@ -26,6 +26,8 @@ from app.services.media_storage_service import PRIVATE_MEDIA_FOLDERS
 from app.services.smartflow.bulk_message_service import BulkMessageService
 from app.utils.responses import success_response
 
+import utils.transport
+import utils.session
 # Never called before: the root logger stayed at WARNING, so every logger.info in the
 # app (call stream start, TTS, barge-in...) was silently dropped in production.
 configure_logging()
